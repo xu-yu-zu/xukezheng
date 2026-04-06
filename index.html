@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>作品展示</title>
+    <style>
+        /* 极致简约：去除一切干扰 */
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #fdfcfb; /* 极柔和的奶油暖白，护眼且高雅 */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            width: 100vw;
+            overflow: hidden; /* 禁止滚动，保持纯净 */
+        }
+
+        .container {
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            animation: fadeIn 1.5s ease-out; /* 只有这一个柔和的入场效果 */
+        }
+
+        img {
+            /* 适配所有屏幕：保持比例，不拉伸 */
+            max-width: 92vw;
+            max-height: 92vh;
+            object-fit: contain;
+            
+            /* 极细的装饰线和阴影，增加质感而非负担 */
+            border-radius: 4px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.05);
+            border: 1px solid rgba(0, 0, 0, 0.02);
+        }
+
+        /* 极简淡入动画 */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        /* 隐藏滚动条 */
+        ::-webkit-scrollbar {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- 核心主角：xukezheng.jpg -->
+        <img src="xukezheng.jpg" alt="Portrait">
+    </div>
+
+</body>
+</html>
